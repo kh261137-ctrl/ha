@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+table, th, td {
+  border:1px solid black;
+}
+a:hover{
+background-color:yellow;
+font-size:18px;
+}
+</style>
+<link rel="stylesheet" href="stylehome.css">
+<title>Home page</title>
+</head>
+<body>
+<header>
+<img src="logo.png" alt="logo.png" width="150" height="100">
+<h1> Excellent Restaurant </h1>
+<nav>
+<a href="indexhomepage,html"><button type="button">Home</button></a>
+<a href="login.html"><button type="button">Login</button></a>
+</nav>
+</header>
+<main>
+<h2>Offer</h2>
+<img src="offer.png" alt="offer.png" width="400" height="300">
+<h2>menu</h2>
+<table style="width:100%">
+ <tr>
+    <th>Images</th>
+    <th>Dish name</th>
+    <th>price</th>
+  </tr>
+  <tr>
+    <td><img src="pastaa.png" alt="pastaa.png" width="150" height="90"></td>
+    <td>Pasta</td>
+    <td>SAR70</td>
+  </tr>
+  <tr>
+    <td><img src="pizza.png" alt="pizza.png" width="150" height="90"></td>
+    <td>Pizza</td>
+    <td>SAR45</td>
+  </tr>
+  <tr>
+    <td><img src="shaorma.png" alt="shaorma.png" width="150" height="90"></td>
+    <td>Shaorma</td>
+    <td>SAR35</td>
+  </tr>
+  </table>
+  </main>
+  <footer>
+  <p>phone:0577231198</p>
+  <p> Email:<a href="excellent Restaurant@gmail.com">Excellent Restaurant@gmail.com</a></p>
+  <p><a href="https://www.instagram.com/">Instagram</a></p>
+  <p><a href="https://x.com/">X</a></p>
+  <p><a href="https://www.facebook.com/"> Facebook</a></p>
+   <p><a href="Accessibility.html"> Accessibility link</a></p>
+    <p>&copy; 2026 Excellent Restaurant</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,211 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Lato', sans-serif;
+    background-color: #F5EBDD;
+    color: #49352A;
+}
+
+/* Header */
+header {
+    background-color: #E8D3B5;
+    padding: 30px 40px;
+    text-align: center;
+    border-bottom: 4px solid #C87535;
+}
+
+header img {
+    width: 150px;
+    height: 100px;
+    object-fit: contain;
+}
+
+header h1 {
+    font-family: 'Playfair Display', serif;
+    color: #754323;
+    font-size: 40px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin: 12px 0;
+}
+
+/* Navigation */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav button {
+    background-color: #C87535;
+    color: white;
+    border: none;
+    padding: 13px 35px;
+    border-radius: 30px;
+    font-family: 'Lato', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background-color: #754323;
+    transform: translateY(-2px);
+}
+
+/* Main Section */
+main {
+    width: 94%;
+    max-width: 1350px;
+    margin: 55px auto;
+    text-align: center;
+}
+
+/* Section Headings */
+main h2 {
+    font-family: 'Playfair Display', serif;
+    color: #754323;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 40px 0 25px;
+}
+
+/* Offer Image */
+main > img {
+    width: 550px;
+    max-width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 18px;
+    border: 5px solid white;
+    box-shadow: 0 10px 25px rgba(73, 53, 42, 0.15);
+    transition: 0.3s;
+}
+
+main > img:hover {
+    transform: scale(1.02);
+}
+
+/* Menu Table */
+table {
+    width: 100%;
+    max-width: 1250px;
+    margin: 35px auto 50px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: white;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(73, 53, 42, 0.15);
+    border: 1px solid #E8D3B5;
+}
+
+/* Table Header */
+th {
+    background-color: #754323;
+    color: #FFFFFF;
+    padding: 25px 18px;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+/* Table Cells */
+td {
+    padding: 22px 18px;
+    border-bottom: 1px solid #E8D3B5;
+    text-align: center;
+    color: #49352A;
+    font-family: 'Lato', sans-serif;
+    font-size: 19px;
+    font-weight: 500;
+}
+
+/* Food Images */
+td img {
+    width: 190px;
+    height: 125px;
+    object-fit: cover;
+    border-radius: 14px;
+    border: 3px solid #F0DFCA;
+    box-shadow: 0 4px 12px rgba(73, 53, 42, 0.12);
+    transition: 0.3s;
+}
+
+td img:hover {
+    transform: scale(1.06);
+    border-color: #C87535;
+}
+
+/* Table Rows */
+tr:nth-child(even) {
+    background-color: #FAF5EE;
+}
+
+tr:hover {
+    background-color: #F2E3D0;
+    transition: 0.3s;
+}
+
+/* Footer */
+footer {
+    background-color: #49352A;
+    color: #F5EBDD;
+    text-align: center;
+    padding: 30px;
+    margin-top: 60px;
+    font-family: 'Lato', sans-serif;
+    font-size: 15px;
+}
+
+footer a {
+    color: #E8B77D;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+footer p {
+    margin: 12px;
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+    main {
+        width: 96%;
+    }
+
+    table {
+        font-size: 14px;
+    }
+
+    td img {
+        width: 100px;
+        height: 75px;
+    }
+
+    th, td {
+        padding: 12px 6px;
+        font-size: 14px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    main h2 {
+        font-size: 28px;
+    }
+}
